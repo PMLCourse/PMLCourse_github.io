@@ -21,20 +21,6 @@ If you have a very private matter, you may email the instructors and Head TA.
 </div>
 
 
-</div>
-
-
-# 🏫 Staff
-
-## **👨‍🏫 Instructors**
-
-| ![Jennifer Listgarten](https://via.placeholder.com/100) | **Jennifer Listgarten**  <br> 📧 [jennl@berkeley.edu](mailto:jennl@berkeley.edu)  <br> Professor Listgarten’s group works on machine learning and applied statistics as it relates to computational biology. <br> To see more, visit [this page](#). |
-|----------------------------------|------------------------------------------------|
-
-| ![Seyyed Ali Emami](https://via.placeholder.com/100) | **Seyyed Ali Emami**  <br> 📧 [emami@sharif.edu](mailto:emami@sharif.edu)  <br> Assistant Professor of Aerospace Engineering, Sharif University of Technology. <br> To see more, visit [this page](#). |
-|----------------------------------|------------------------------------------------|
-
-
 
 <!DOCTYPE html>
 <html lang="en">
@@ -89,15 +75,6 @@ If you have a very private matter, you may email the instructors and Head TA.
     <h1 style="text-align: center;">🏫 Staff</h1>
     <div class="staff-container">
         
-        <div class="staff-card">
-            <img src="https://via.placeholder.com/100" alt="Jennifer Listgarten" class="staff-image">
-            <div class="staff-info">
-                <strong>Jennifer Listgarten</strong>
-                <a href="mailto:jennl@berkeley.edu">jennl@berkeley.edu</a>
-                <p>Professor Listgarten’s group works on machine learning and applied statistics as it relates to computational biology.  
-                To see more, visit <a href="#">this page</a>.</p>
-            </div>
-        </div>
 
         <div class="staff-card">
             <img src="https://via.placeholder.com/100" alt="Seyyed Ali Emami" class="staff-image">
