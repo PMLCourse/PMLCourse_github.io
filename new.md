@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Home
+title: New
 nav_order: 1
 nav_exclude: false
 permalink: index.html
