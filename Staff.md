@@ -20,8 +20,6 @@ If you have a very private matter, you may email the instructors and Head TA.
     </div>
 </div>
 
-https://github.com/PMLCourse/PMLCourse.github.io/blob/main/images/Dr.Emami
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
