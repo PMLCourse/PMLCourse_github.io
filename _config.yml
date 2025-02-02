@@ -1,8 +1,9 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: Principles of Machine Learning
+description: This course provides a comprehensive introduction to the principles and applications of machine learning. Designed for both undergraduate and graduate students from diverse academic backgrounds, the course balances theoretical foundations with practical implementations. Students will learn fundamental machine learning algorithms, their mathematical underpinnings, and how to apply them to real-world problems. Through a combination of lectures and hands-on programming exercises using Python and popular machine learning libraries, students will develop the skills needed to understand, implement, and evaluate machine learning solutions. The course emphasizes both the theoretical concepts necessary for graduate-level research and the practical skills valued in industry applications.
+
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://pmlcourse.github.io
 
 aux_links:
   Template Repository: https://github.com/just-the-docs/just-the-docs-template
