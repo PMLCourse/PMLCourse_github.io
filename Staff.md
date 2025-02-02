@@ -1,3 +1,8 @@
+---
+title: Course Staff
+layout: home
+---
+
 # Staff
 
 Below is the course staff for the semester. Please make an Ed post before emailing TAs and instructors.  
