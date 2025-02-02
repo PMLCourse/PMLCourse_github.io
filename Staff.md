@@ -12,7 +12,7 @@ If you have a very private matter, you may email the instructors and Head TA.
 <div style="display: flex; flex-direction: column; gap: 20px;">
 
 <div style="display: flex; align-items: center; background: #f8f9fa; border-radius: 10px; padding: 15px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1);">
-    <img src="https://via.placeholder.com/100" alt="Jennifer Listgarten" style="border-radius: 50%; width: 100px; height: 100px; margin-right: 20px;">
+    <img src="https://github.com/PMLCourse/PMLCourse.github.io/blob/main/images/Dr.Emami" alt="Jennifer Listgarten" style="border-radius: 50%; width: 100px; height: 100px; margin-right: 20px;">
     <div>
         <strong>Seyyed Ali Emami</strong>  
         <a href="mailto:emami@sharif.edu">emami@sharif.edu</a>  
@@ -20,7 +20,7 @@ If you have a very private matter, you may email the instructors and Head TA.
     </div>
 </div>
 
-
+https://github.com/PMLCourse/PMLCourse.github.io/blob/main/images/Dr.Emami
 
 <!DOCTYPE html>
 <html lang="en">
