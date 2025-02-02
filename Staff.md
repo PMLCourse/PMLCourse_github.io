@@ -24,3 +24,12 @@ If you have a very private matter, you may email the instructors and Head TA.
 </div>
 
 
+# 🏫 Staff
+
+## **👨‍🏫 Instructors**
+
+| ![Jennifer Listgarten](https://via.placeholder.com/100) | **Jennifer Listgarten**  <br> 📧 [jennl@berkeley.edu](mailto:jennl@berkeley.edu)  <br> Professor Listgarten’s group works on machine learning and applied statistics as it relates to computational biology. <br> To see more, visit [this page](#). |
+|----------------------------------|------------------------------------------------|
+
+| ![Seyyed Ali Emami](https://via.placeholder.com/100) | **Seyyed Ali Emami**  <br> 📧 [emami@sharif.edu](mailto:emami@sharif.edu)  <br> Assistant Professor of Aerospace Engineering, Sharif University of Technology. <br> To see more, visit [this page](#). |
+|----------------------------------|------------------------------------------------|
