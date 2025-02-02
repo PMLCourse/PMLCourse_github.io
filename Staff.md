@@ -24,8 +24,3 @@ If you have a very private matter, you may email the instructors and Head TA.
 </div>
 
 
-### ![Jennifer Listgarten](https://via.placeholder.com/100) **Jennifer Listgarten**  
-📧 [jennl@berkeley.edu](mailto:jennl@berkeley.edu)  
-Professor Listgarten’s group works on machine learning and applied statistics as it relates to computational biology.  
-To see more, visit [this page](#).
-
