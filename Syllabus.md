@@ -10,7 +10,7 @@ This course provides a comprehensive introduction to the principles and applicat
 
 # Syllabus
 
-## Week 1: Introduction to Machine Learning
+### Week 1: Introduction to Machine Learning
 - What is machine learning?
 - Types of machine learning problems
 - Python programming basics
@@ -25,7 +25,7 @@ This course provides a comprehensive introduction to the principles and applicat
 - Optimization basics
 
 
-## Week 4-5: Supervised Learning - Regression
+### Week 4-5: Supervised Learning - Regression
 - Linear regression
 - Polynomial regression
 - Regularization techniques
@@ -33,7 +33,7 @@ This course provides a comprehensive introduction to the principles and applicat
 - Applications: System modeling, performance prediction (e.g., Flight path prediction, fuel efficiency modeling)
 
 
-## Week 5-6: Supervised Learning - Classification
+### Week 5-6: Supervised Learning - Classification
 - Logistic regression
 - Support Vector Machines
 - Decision trees and random forests
@@ -41,7 +41,7 @@ This course provides a comprehensive introduction to the principles and applicat
 - Applications: Fault detection, flight phase classification, Quality control
 
 
-## Week 7-8: Unsupervised Learning
+### Week 7-8: Unsupervised Learning
 - Clustering algorithms (K-means, Hierarchical, DBSCAN)
 - Dimensionality reduction (PCA, t-SNE)
 - Anomaly detection
@@ -49,14 +49,14 @@ This course provides a comprehensive introduction to the principles and applicat
 - Applications: Process monitoring, pattern discovery, Flight data clustering, anomaly detection
 
 
-## Week 9: Neural Networks Fundamentals
+### Week 9: Neural Networks Fundamentals
 - Artificial Neural Networks architecture
 - Backpropagation
 - Activation functions
 - Implementation using TensorFlow/Keras
 
 
-## Week 10-11: Deep Learning
+### Week 10-11: Deep Learning
 - Convolutional Neural Networks
 - Recurrent Neural Networks
 - Deep learning for time series data
@@ -65,28 +65,28 @@ This course provides a comprehensive introduction to the principles and applicat
 - Applications: Signal processing, computer vision in engineering, Object detection in satellite imagery, time-series analysis
 
 
-## Week 12: Reinforcement Learning
+### Week 12: Reinforcement Learning
 - Markov Decision Processes
 - Q-learning
 - Policy Gradient methods (*)
 - Applications: Control systems, resource optimization
 
 
-## Week 13: Model Evaluation and Validation
+### Week 13: Model Evaluation and Validation
 - Cross-validation techniques
 - Performance metrics (accuracy, precision, recall, and F1-score)
 - Bias-variance tradeoff (*)
 - Model selection and hyperparameter tuning
 
 
-## Week 14: Advanced Topics
+### Week 14: Advanced Topics
 - Transfer learning
 - Ensemble methods
 - Explainable AI
 - Few-shot and zero-shot learning
 
 
-## Week 15: Practical Considerations
+### Week 15: Practical Considerations
 - Data cleaning, normalization, and transformation
 - Feature selection and extraction techniques
 - Industry case studies (Predictive maintenance, Flight data analysis, Aerospace design optimization, Autonomous systems and control)
