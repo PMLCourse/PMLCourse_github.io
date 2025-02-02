@@ -16,7 +16,6 @@ If you have a very private matter, you may email the instructors and Head TA.
         <strong>Dr. Seyyed Ali Emami</strong>
         <a href="mailto:emami@sharif.edu">emami@sharif.edu</a>
         <p>Assistant Professor of Aerospace Engineering, Sharif University of Technology.  
-        To see more, visit <a href="#">this page</a>.</p>
     </div>
 </div>
 
