@@ -8,7 +8,7 @@ layout: home
 
 This course provides a comprehensive introduction to the principles and applications of machine learning. Designed for both undergraduate and graduate students from diverse academic backgrounds, the course balances theoretical foundations with practical implementations. Students will learn fundamental machine learning algorithms, their mathematical underpinnings, and how to apply them to real-world problems. Through a combination of lectures and hands-on programming exercises using Python and popular machine learning libraries, students will develop the skills needed to understand, implement, and evaluate machine learning solutions. The course emphasizes both the theoretical concepts necessary for graduate-level research and the practical skills valued in industry applications.
 
-## Syllabus
+# Syllabus
 Week 1: Introduction to Machine Learning
 - What is machine learning?
 - Types of machine learning problems
@@ -16,59 +16,67 @@ Week 1: Introduction to Machine Learning
 - Introduction to scientific computing (NumPy, Pandas)
 - Case studies: ML applications in aerospace industry
 
-Week 1-3: Mathematical Foundations
+
+## Week 1-3: Mathematical Foundations
 - Linear algebra review
 - Probability and statistics
 - Calculus concepts
 - Optimization basics
 
-  Week 4-5: Supervised Learning - Regression
+
+## Week 4-5: Supervised Learning - Regression
 - Linear regression
 - Polynomial regression
 - Regularization techniques
 - Gradient descent algorithms
-- Applications: System modeling, performance prediction (e.g., Flight path prediction, fuel efficiency
-modeling)
+- Applications: System modeling, performance prediction (e.g., Flight path prediction, fuel efficiency modeling)
 
-Week 5-6: Supervised Learning - Classification
+
+## Week 5-6: Supervised Learning - Classification
 - Logistic regression
 - Support Vector Machines
 - Decision trees and random forests
 - k-Nearest Neighbors
 - Applications: Fault detection, flight phase classification, Quality control
 
-Week 7-8: Unsupervised Learning
+
+## Week 7-8: Unsupervised Learning
 - Clustering algorithms (K-means, Hierarchical, DBSCAN)
 - Dimensionality reduction (PCA, t-SNE)
 - Anomaly detection
 - Gaussian Mixture Models
 - Applications: Process monitoring, pattern discovery, Flight data clustering, anomaly detection
 
-Week 9: Neural Networks Fundamentals
+
+## Week 9: Neural Networks Fundamentals
 - Artificial Neural Networks architecture
 - Backpropagation
 - Activation functions
 - Implementation using TensorFlow/Keras
 
-Week 10-11: Deep Learning
+
+## Week 10-11: Deep Learning
 - Convolutional Neural Networks
 - Recurrent Neural Networks
 - Deep learning for time series data
 - Modern architectures (Transformers basics)(*)
 - Transfer learning (*)
 - Applications: Signal processing, computer vision in engineering, Object detection in satellite imagery, time-series analysis
-- 
-Week 12: Reinforcement Learning
+
+
+## Week 12: Reinforcement Learning
 - Markov Decision Processes
 - Q-learning
 - Policy Gradient methods (*)
 - Applications: Control systems, resource optimization
 
-Week 13: Model Evaluation and Validation
+
+## Week 13: Model Evaluation and Validation
 - Cross-validation techniques
 - Performance metrics (accuracy, precision, recall, and F1-score)
 - Bias-variance tradeoff (*)
 - Model selection and hyperparameter tuning
+
 
 ## Week 14: Advanced Topics
 - Transfer learning
@@ -76,12 +84,12 @@ Week 13: Model Evaluation and Validation
 - Explainable AI
 - Few-shot and zero-shot learning
 
+
 ## Week 15: Practical Considerations
 - Data cleaning, normalization, and transformation
 - Feature selection and extraction techniques
 - Industry case studies (Predictive maintenance, Flight data analysis, Aerospace design optimization, Autonomous systems and control)
 - Model deployment basics (*)
-
 
 
 This is a *bare-minimum* template to create a Jekyll site that uses the [Just the Docs] theme. You can easily set the created site to be published on [GitHub Pages] – the [README] file explains how to do that, along with other details.
