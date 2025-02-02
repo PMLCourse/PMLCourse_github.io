@@ -15,9 +15,8 @@ If you have a very private matter, you may email the instructors and Head TA.
     <img src="https://via.placeholder.com/100" alt="Jennifer Listgarten" style="border-radius: 50%; width: 100px; height: 100px; margin-right: 20px;">
     <div>
         <strong>Seyyed Ali Emami</strong>  
-        📧 <a href="mailto:emami@sharif.edu">jennl@berkeley.edu</a>  
-        <p>Professor Listgarten’s group works on machine learning and applied statistics as it relates to computational biology.  
-        To see more, visit <a href="#">this page</a>.</p>
+        📧 <a href="mailto:emami@sharif.edu">emami@sharif.edu</a>  
+        <p>Assistant Professor of Aerospace engineering, Sharif University of Technologye, visit <a href="#">this page</a>.</p>
     </div>
 </div>
 
