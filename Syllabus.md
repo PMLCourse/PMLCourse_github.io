@@ -9,7 +9,8 @@ layout: home
 This course provides a comprehensive introduction to the principles and applications of machine learning. Designed for both undergraduate and graduate students from diverse academic backgrounds, the course balances theoretical foundations with practical implementations. Students will learn fundamental machine learning algorithms, their mathematical underpinnings, and how to apply them to real-world problems. Through a combination of lectures and hands-on programming exercises using Python and popular machine learning libraries, students will develop the skills needed to understand, implement, and evaluate machine learning solutions. The course emphasizes both the theoretical concepts necessary for graduate-level research and the practical skills valued in industry applications.
 
 # Syllabus
-Week 1: Introduction to Machine Learning
+
+## Week 1: Introduction to Machine Learning
 - What is machine learning?
 - Types of machine learning problems
 - Python programming basics
