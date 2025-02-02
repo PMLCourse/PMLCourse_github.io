@@ -18,7 +18,7 @@ This course provides a comprehensive introduction to the principles and applicat
 - Case studies: ML applications in aerospace industry
 
 
-## Week 1-3: Mathematical Foundations
+### Week 1-3: Mathematical Foundations
 - Linear algebra review
 - Probability and statistics
 - Calculus concepts
