@@ -1,18 +1,58 @@
 ---
-title: Course Staff
-layout: home
+layout: page
+title: Staff
+description: CSE 234 Winter 2025 Staff
 ---
 
 # Staff
 
-## **Instructors**
+## Instructor
 
-<div class="staff-card">
-    <img src="https://raw.githubusercontent.com/PMLCourse/PMLCourse.github.io/main/images/Dr.Emami" alt="Dr. Emami" class="staff-image">
-    <div class="staff-info">
-        <strong>Dr. Seyyed Ali Emami</strong>
-        <a href="mailto:emami@sharif.edu">emami@sharif.edu</a>
-        <p>Assistant Professor of Aerospace Engineering, Sharif University of Technology.  
-    </div>
+{% assign instructors = site.staffers | where: 'role', 'Instructor' %}
+
+<div class="role flex">
+{% for staffer in instructors %}
+{{ staffer }}
+{% endfor %}
 </div>
 
+<!-- ## Lead GSIs
+
+_All office hours are held in-person in Warren 101 unless otherwise specified_
+
+{% assign leads = site.staffers | where: 'role', '20-hour Lead uGSI (UCS2)' %}
+
+<div class="role flex">
+{% for staffer in leads %}
+{{ staffer }}
+{% endfor %}
+</div> -->
+
+## Teaching Assistants
+
+<!-- _All office hours are held in-person in Warren 101 unless otherwise specified_ -->
+
+{% assign teaching_assistants = site.staffers | where: 'role', 'Teach Assistant' %}
+
+<div class="role flex">
+{% for staffer in teaching_assistants %}
+{{ staffer }}
+{% endfor %}
+</div>
+
+<!-- ## Tutors
+
+{% assign tutors = site.staffers | where: 'role', 'Tutor (UCS1)' %}
+
+<div class="role flex">
+{% for staffer in tutors %}
+{{ staffer }}
+{% endfor %}
+</div>  -->
+
+<script src="../assets/darkmode.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", (event) => {
+    onLoad();
+});
+</script>
