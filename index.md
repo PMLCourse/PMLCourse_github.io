@@ -2,7 +2,7 @@
 layout: home
 title: Home
 nav_order: 1
-nav_exclude: false
+nav_exclude: true
 permalink: index.html
 seo:
   type: Course
