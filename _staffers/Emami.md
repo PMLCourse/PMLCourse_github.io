@@ -3,7 +3,7 @@ name: Seyyed Ali Emami Khansari
 pronouns: he/him
 role: Instructor
 email: emami@sharif.edu
-photo: staff/hao.jpg
+photo: staff/Emami.jpg
 office-hours: Every Friday 1:30-2:30 pm @HDSI 440
-bio: <a href ="https://cseweb.ucsd.edu/~haozhang/">Hao</a> is an Assistant Professor at HDSI and CSE. Hao has developed several popular open models and systems such as Vicuna and vLLM.
+bio: <a href ="https://scholar.google.com/citations?user=MvacY6AAAAAJ&hl=en">Hao</a> is an Assistant Professor at HDSI and CSE.
 ---
