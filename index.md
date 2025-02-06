@@ -9,10 +9,10 @@ seo:
   name: CSE 234 Winter 2025
 ---
 
-# CSE 234: Data Systems for Machine Learning
+# Principles of Machine Learning
 
 {: .mb-2 }
-Instructor: Hao Zhang, UC San Diego, Winter 2025
+Instructor: Emami, SUT, Winter 2025
 {: .mb-2 .fs-6 .text-grey-dk-000 }
 
 <button class="js-toggle-dark-mode dm-btn btn">Toggle Dark Mode</button>
