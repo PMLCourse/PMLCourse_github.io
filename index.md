@@ -6,7 +6,7 @@ nav_exclude: false
 permalink: index.html
 seo:
   type: Course
-  name: CSE 234 Winter 2025
+  name: PML 234 Winter 2025
 ---
 
 # Principles of Machine Learning
