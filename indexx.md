@@ -3,7 +3,7 @@ layout: home
 title: Home
 nav_order: 1
 nav_exclude: true
-permalink: index.html
+permalink: indexx.html
 seo:
   type: Course
   name: PML 234 Winter 2025
